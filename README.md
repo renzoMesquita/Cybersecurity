@@ -75,20 +75,6 @@ python recon.py --target 192.168.56.10 --ports 1-1024 --timeout 1
 | `--target` | IP ou domínio do alvo (apenas autorizado) |
 | `--ports` | Intervalo de portas, ex.: `1-1024` |
 | `--timeout` | Tempo limite por conexão, em segundos |
-
-## Estrutura do repositório
-
-```
-recon-tool/
-├── recon.py            # ponto de entrada (CLI)
-├── modules/            # um módulo por funcionalidade
-│   ├── portscan.py
-│   ├── banner.py
-│   └── ...
-├── wordlists/          # listas usadas nos módulos de brute-force
-├── setup.sh            # script de preparação do ambiente
-├── requirements.txt
-└── README.md
 ```
 
 ## Roadmap
@@ -103,12 +89,6 @@ recon-tool/
 | v0.6 | Enumeração de subdomínios |
 | v0.7 | Modo completo + relatório em Markdown |
 | v1.0 | Documentação, exemplos e publicação |
-
-## Diário de aprendizado
-
-Anotações curtas do que aprendi em cada etapa (preencher conforme o projeto evolui).
-
-- _v0.1 — ..._
 
 ## Licença
 
