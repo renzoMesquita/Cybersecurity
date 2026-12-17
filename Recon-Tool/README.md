@@ -104,12 +104,6 @@ recon-tool/
 | v0.7 | Modo completo + relatório em Markdown |
 | v1.0 | Documentação, exemplos e publicação |
 
-## Diário de aprendizado
-
-Anotações curtas do que aprendi em cada etapa (preencher conforme o projeto evolui).
-
-- _v0.1 — ..._
-
 ## Licença
 
 Distribuído sob a licença MIT. Veja o arquivo [`LICENSE`](LICENSE) para mais detalhes.
